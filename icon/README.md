@@ -1,0 +1,2 @@
+The icon needs replacing with a proper design instead of AI (photoshop also did not like converting it to .ico).
+If anyone is interested in replacing this icon with something better please contact me or do a pull request.
